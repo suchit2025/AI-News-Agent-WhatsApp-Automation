@@ -61,7 +61,6 @@ USER_WHATSAPP_NUMBER=whatsapp:+91xxxxxxxxxx
 
 ## 🎯 Why This Project?
 - ✅ Real-world automation
-- 🤝 Recruiter-friendly visual clarity
 - 🔗 API orchestration
 - 📬 Messaging integration
 - 🧠 LLM-powered summarization
