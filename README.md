@@ -1,6 +1,9 @@
 # 🧠 AI News Agent – Built with Flowise AI
 
 <img width="1902" height="872" alt="image" src="https://github.com/user-attachments/assets/f051f3d4-fa0a-4dc4-bd5c-53b1c6a6bddf" />
+<img width="1600" height="1214" alt="image" src="https://github.com/user-attachments/assets/4c2b7ece-fde8-433c-8809-e301dc2f4f76" />
+<img width="1600" height="1197" alt="image" src="https://github.com/user-attachments/assets/191d42fc-94da-4a32-9430-f21ada83b027" />
+
 
 ## 🚀 Overview
 This agent fetches the latest **AI news** using an LLM and delivers it to a user's **WhatsApp number** via **Twilio API**. Built entirely in **Flowise AI**, it showcases no-code automation, real-time data fetching, and messaging integration.
